@@ -1,0 +1,375 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap");
+
+:root {
+  --green: #3de07e;
+  --red: #e83f57;
+  --grey-dark: #3a3a3a;
+  --grey-medium: #2d2d2d;
+  --white: white;
+  --black: black;
+
+  --font-body: "Fira Sans", sans-serif;
+  --font-heading: "Roboto", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--black);
+  font-family: var(--font-body);
+  color: var(--white);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+}
+
+ul {
+  list-style: none;
+}
+
+/* HEADER */
+header {
+  background-color: var(--green);
+  height: 350px;
+  max-width: 1440px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5rem;
+}
+
+header h1 {
+  color: var(--black);
+  font-size: 4rem;
+  padding-bottom: 4rem;
+}
+
+.header-logo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 180px;
+}
+
+.burger-menu {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+}
+
+.burger-menu img {
+  width: 40px;
+}
+
+/* SMÅ KORT - 3 kolumner */
+.img-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  max-width: 999px;
+  gap: 1.5rem;
+  padding: 0 0 2rem 0;
+  margin: 0 auto;
+  row-gap: 6rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 580px;
+  padding-bottom: 0;
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.card h2 {
+  font-size: 2.125rem;
+  margin: 0.75rem 0 0.75rem 0;
+  font-weight: 700;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.card button {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-size: 0.75rem;
+}
+/*  STORA KORT - 2 kolumner */
+.big-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  padding: 0 0 4rem 0;
+  max-width: 999px;
+  margin: 6rem auto 0 auto;
+}
+
+.big-card {
+  background-color: var(--white);
+  color: var(--black);
+  display: flex;
+  flex-direction: column;
+}
+
+.big-card figure {
+  margin: 0;
+}
+
+.big-card img {
+  width: 100%;
+  display: block;
+}
+
+.big-card section {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.big-card h2 {
+  font-size: 2.125rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.big-card p {
+  flex-grow: 1;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 4rem;
+}
+
+/* KNAPPAR */
+.button,
+.buy-button,
+.remove-item {
+  background-color: var(--red);
+  color: var(--white);
+  border: none;
+  width: fit-content;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.button:hover,
+.buy-button:hover,
+.remove-item:hover {
+  background-color: #d63549;
+}
+
+/* CHECKOUT - Varukorg */
+.order-cart {
+  padding: 2rem 4rem;
+  max-width: 998px;
+  margin: 0 auto;
+}
+
+.order-cart > h2 {
+  font-size: 2.5rem;
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.order-container {
+  margin-bottom: 3rem;
+}
+
+.order-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.order-items {
+  background-color: var(--white);
+  color: var(--black);
+  display: flex;
+  flex-direction: column;
+}
+
+.order-items figure {
+  margin: 0;
+}
+
+.order-items img {
+  width: 100%;
+  display: block;
+}
+
+.order-items section {
+  padding: 1rem 1.5rem;
+  background-color: var(--white);
+}
+
+.order-items h2 {
+  font-size: 1rem;
+  margin: 1.3rem 0 0.32rem 0;
+  font-weight: 700;
+}
+
+.remove-item {
+  margin: 0 0 0.75rem 0.75rem;
+  width: fit-content;
+}
+
+/* TABELL - Prislista */
+
+.price-summary {
+  margin: 5rem 0;
+}
+
+.price-summary table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.5rem;
+}
+
+.price-summary thead tr {
+  background-color: #ed36362c;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.price-summary th,
+.price-summary td {
+  padding: 1.1rem 1rem 1.1rem 0;
+  padding-left: 0;
+}
+
+.price-summary th {
+  font-weight: 700;
+  text-align: left;
+}
+thead .right {
+  padding-right: 5.5rem;
+}
+thead .center {
+  padding-left: 1.5rem;
+}
+.price-summary tbody {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.price-summary tfoot {
+  border-top: 2px solid #d9d9d9;
+}
+
+.price-summary tfoot th,
+.price-summary tfoot td {
+  font-weight: 700;
+  font-size: 2rem;
+  padding: 1.5rem;
+  padding-left: 0;
+}
+
+.buy-button {
+  display: block;
+  max-width: 100%;
+  margin: 7rem 0 3rem auto;
+  padding: 0.63rem 1rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+  border: none;
+  cursor: pointer;
+}
+/* FOOTER */
+footer {
+  background-color: var(--grey-dark);
+  padding: 3rem 4rem 6rem 4rem;
+  max-width: 1400px;
+  margin-top: 4rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 14rem;
+  max-width: 1400px;
+  margin: 1rem auto;
+  padding-left: 12rem;
+}
+
+.footer-links > * {
+  flex: 0 1 auto;
+}
+
+.footer-links h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.footer-links nav li {
+  margin-bottom: 0.5rem;
+}
+
+.link {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.link:hover {
+  color: rgb(135, 187, 204);
+}
+
+.footer-links address {
+  font-style: normal;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.social-media h2 {
+  margin-bottom: 1rem;
+}
+
+.icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.icons img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.icons img:hover {
+  transform: scale(1.1);
+}
